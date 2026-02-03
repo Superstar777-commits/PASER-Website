@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PASER</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+    
+<header class="header">
+
+    <img src="images/logo.jpg" alt="PASER Logo" class="logo-bg">
+
+
+    <div class="logo">
+        <span class="logo-text">Pan-African Science Education Research</span>
+    </div>
+
+
+    <div class="header-right">
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <nav id="dropdown-menu" class="dropdown-menu">
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('about')">About</a>
+        <a onclick="showSection('conferences')">Conferences</a>
+        <a onclick="showSection('membership')">Membership</a>
+        <a onclick="showSection('news')">News & Events</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section active">
+    
+    <div class="video-bg">
+        <video autoplay muted loop playsinline>
+            <source src="images/Page%20of%20Home.mp4" type="video/mp4">
+        </video>
+    </div>
+
+<div class="image-grid vertical">
+    <div class="image-card" onclick="showSection('conferences')" style="background-image:url('images/conference.png')">
+        <div class="overlay">Conferences</div>
+    </div>
+
+    <div class="image-card" onclick="showSection('membership')" style="background-image:url('images/news.png')">
+        <div class="overlay">Membership</div>
+    </div>
+
+    <div class="image-card" onclick="showSection('news')" style="background-image:url('images/membership.png')">
+        <div class="overlay">News & Events</div>
+    </div>
+
+    <div class="image-card" onclick="showSection('about')" style="background-image:url('images/about.png')">
+        <div class="overlay">About</div>
+    </div>
+    
+    <!-- HOME QUICK LINKS -->
+<div class="home-tabs">
+    <div class="home-tab"
+         style="background-image:url('images/about.png')"
+         onclick="showSection('about')">
+        <span>About Us</span>
+    </div>
+
+    <div class="home-tab"
+         style="background-image:url('images/conference.png')"
+         onclick="goToConference2026()">
+        <span>2026 Conference</span>
+    </div>
+
+    <div class="home-tab"
+         style="background-image:url('images/news.png')"
+         onclick="showSection('membership')">
+        <span>Members Area</span>
+    </div>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="section">
+
+    <!-- BIG MASTER CONTAINER -->
+    <div class="about-master-card">
+
+        <!-- ===== INTRO ===== -->
+        <div class="about-intro about-lined">
+            <h2>About PASER</h2>
+
+            <p>
+                Pan-African Science Education Research (PASER) is a dynamic community of scholars,
+                educators, and researchers dedicated to advancing science education across Africa
+                through collaborative research, knowledge exchange, and mentorship.
+            </p>
+
+            <p>
+                PASER organizes an annual online conference that provides a platform for students
+                and scholars to present research, discuss emerging trends, and build professional networks.
+            </p>
+        </div>
+
+
+        <!-- ===== HISTORY ===== -->
+        <div class="about-history">
+            <h3>Annual Conference History</h3>
+
+            <ul class="timeline">
+                <li>2022 – University of Johannesburg</li>
+                <li>2023 – Rhodes University</li>
+                <li>2024 – University of KwaZulu-Natal</li>
+                <li>2025 – University of Johannesburg</li>
+            </ul>
+            
+        </div>
+
+
+        <!-- ===== LEADERSHIP GREEN CARDS ===== -->
+        <h3 class="section-title">Leadership in Academia</h3>
+        
+        <div class="leadership-grid">
+            
+
+
+            <div class="leader-card">
+                <img src="images/Umesh Image.png" alt="Prof Umesh Ramnarain">
+                <h4>Professor Umesh Ramnarain</h4>
+                <p>
+                    Umesh Ramnarain is a Professor of Science Education, and Director of the Centre for Advanced Learning Technologies in Science, Technology, Engineering, Arts and Mathematics (CALTSTEAM) research centre at the University of Johannesburg, South Africa. His main research interest is inquiry-based science education, with a particular focus on its uptake in South African classrooms, where the unequal funding policies of the previous Apartheid education system have resulted in learning contexts that are complex and diverse. His research is highly impactful and has been published in high-ranking journals within his discipline such as Journal of Research in Science Teaching; Science and Education; International Journal of Science Education, Research in Science Education; Studies in Science Education and so on. He is associate editor of the Q1 journal, Research in Science Education, and has served on the editorial board of Journal of Research in Science Teaching. He has in excess of 80 peer reviewed journal article publications. He is currently a B-rated researcher by the National Research Foundation (NRF). He is recognized among the top 50 Education Scientists in Africa by AD Scientific Index. He is the recipient of the NRF’s prestigious Champion of Research Capacity Development and Transformation Award. He is a member of the Academy of Science of South Africa (ASSAf).
+                </p>
+            </div>
+
+            <div class="leader-card">
+                <img src="images/unnamed.png" alt="Prof Nadaraj Govender">
+                <h4>Professor Nadaraj Govender</h4>
+                <p>
+                    Professor Nadaraj Govender is a Physics/Science Education lecturer at UKZN and previously taught at Springfield College of Education. He was the HOD at SMTE-UKZN for several years. He is NRF rated C- for years 2020 to 2030. He has been teaching UG and PG for several years. He has supervised several PhD and MEd students and published over 44 peer-reviewed journal articles, chapters in books and newspaper articles. He has been promoting transdisciplinarity research in connecting Sciences to IKS, Agriculture, ICTs and Cosmology-religion. He has presented over 60 conference papers nationally and internationally in Poland, Tunisia, Borneo, Turkey, etc. and in Southern Africa in Malawi, Mozambique etc.
+                </p>
+            </div>
+
+            <div class="leader-card">
+                <img src="images/unnamed%20(1).png" alt="Prof Kenneth Ngcoza">
+                <h4>Professor Kenneth Ngcoza</h4>
+                <p>
+                    Prof Kenneth Mlungisi Ngcoza is an Emeritus Professor in Science Education at Rhodes University. His research interests include science curriculum, transformative continuing professional development, Indigenous Knowledge Systems (IKS), Education for Sustainable Development (ESD), and Citizenship Education. He was awarded a C2 rating by NRF for his scholarly work. He is the past President of SAARMSTE, and a member of the African Association for the Study of Indigenous Knowledge Systems (AASIKS). He is on the Editorial Board of the UK-based Research in Science and Technological Education Journal and Journal of Kerbala University in Iraq. He is currently a Professor and Dean of the School of Primary Education at The International University of Management (IUM) in Namibia.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- ===== MISSION ===== -->
+        <div class="about-impact about-lined">
+            <h3>Our Mission & Impact</h3>
+
+            <p>
+                PASER fosters partnerships across institutions and borders to develop innovative
+                teaching methodologies, evidence-based policies, and impactful research.
+            </p>
+
+            <p>
+                Members gain mentorship, collaboration, and opportunities to shape science education
+                across Africa.
+            </p>
+        </div>
+
+    </div>
+    
+</section>
+
+
+
+
+<!-- CONFERENCES -->
+<section id="conferences" class="section">
+
+    <div class="video-bg">
+        <video autoplay muted loop playsinline>
+            <source src="images/Conference.mp4" type="video/mp4">
+        </video>
+    </div>
+    
+
+    
+
+<div class="image-card-layout">
+
+   
+
+    <div class="card-text">
+        <h2 class="page-title">Conferences</h2>
+        <p>
+            Click on the 2026 conference heading to access details about the event,
+            including themes, speakers, schedules, and submission guidelines.
+        </p>
+
+        <p>
+            Stay updated on past and upcoming conferences to engage with the growing
+            community of science education researchers across Africa.
+        </p>
+    </div>
+
+</div>
+
+
+    <!-- Subtabs -->
+    <div class="subtabs">
+        <button onclick="showSub('past')">Past Conferences</button>
+        <button onclick="showSub('conf2026')">2026 Conference</button>
+    </div>
+
+
+
+    <!-- PAST -->
+    <div id="past" class="subsection active">
+
+        <div class="conference-grid">
+
+            <div class="conference-card">
+                <h3>2022 – University of Johannesburg</h3>
+                <p>First PASER Conference launching the research community.</p>
+            </div>
+
+            <div class="conference-card">
+                <h3>2023 – Rhodes University</h3>
+                <p>Expanded postgraduate participation and collaboration.</p>
+            </div>
+
+            <div class="conference-card">
+                <h3>2024 – UKZN</h3>
+                <p>Strengthened continental partnerships and interdisciplinary dialogue.</p>
+            </div>
+            
+            <div class="conference-card">
+                <h3>2025 – University of Johannesburg</h3>
+                <p>Reimagined science education in the African science education landscape.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+<!-- 2026 -->
+<div id="conf2026" class="subsection">
+
+    <!-- INVITATION -->
+    <div class="conference-card-large">
+        <h3>Invitation</h3>
+
+        <p><strong>Theme:</strong> Reimagining Science Education: Inspiring Innovation for Social Impact and Sustainability</p>
+
+        <p>
+            📍 Host: University of Johannesburg <br>
+            📅 Date: Friday, 18 July 2025 (9:00 AM – 5:00 PM) <br>
+            💻 Venue: Virtual (Link shared upon registration)
+        </p>
+
+        <p>
+            PASER provides a platform for postgraduate students across Africa
+            to present and discuss their science education research.
+        </p>
+    </div>
+
+
+    <!-- PLENARY SPEAKER -->
+    <div class="conference-card-large speaker-layout">
+
+        <img src="images/Capps.png" alt="Prof Daniel Capps">
+
+        <div>
+            <h3>Plenary Speaker</h3>
+            <p><strong>Prof Daniel Capps (University of Georgia)</strong></p>
+            <p>
+                Associate Professor in Mathematics, Science, and Social Studies Education.
+                His research focuses on designing meaningful science learning experiences
+                and organizing teaching around “big ideas”.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- PROGRAMME -->
+    <div class="conference-card-large programme-placeholder">
+        Programme will be released soon.
+    </div>
+
+
+    <!-- GUIDELINES -->
+    <div class="conference-card-large">
+        <h3>Paper Submission Guidelines</h3>
+        <ul class="guidelines">
+            <li>Deadline: 30 May 2025</li>
+            <li>Length: 1,650 words</li>
+            <li>APA 7th formatting</li>
+            <li>Double-blind review</li>
+            <li>15-minute presentation</li>
+        </ul>
+    </div>
+
+
+    <!-- RSVP -->
+    <div class="conference-card-large">
+        <h3>Conference Registration (RSVP)</h3>
+
+        <form class="conference-form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Institution" required>
+
+            <select required>
+                <option value="">Role</option>
+                <option>Student</option>
+                <option>Academic</option>
+                <option>Researcher</option>
+            </select>
+
+            <button type="submit">Register for Conference</button>
+        </form>
+    </div>
+
+</div>
+
+
+</section>
+    
+<!-- MEMBERSHIP -->
+<section id="membership" class="section">
+    
+    <div class="video-bg">
+    <video autoplay muted loop playsinline>
+        <source src="images/VID%20MEMBERSHIP.mp4" type="video/mp4">
+    </video>
+    </div>
+
+
+  <div class="image-card-layout">
+
+
+    <div class="card-text">
+        <h2>PASER Membership</h2>
+
+        <p>
+            PASER brings together postgraduate students, researchers, and educators
+            committed to advancing science education across Africa.
+        </p>
+
+        <p>
+            Join our collaborative network to share research, attend conferences,
+            and contribute to innovative teaching and learning practices.
+        </p>
+    </div>
+
+</div>
+
+
+
+    <!-- SUBTABS -->
+    <div class="subtabs">
+        <button onclick="showSub('join')">Become a Member</button>
+        <button onclick="showSub('who')">Who Can Join</button>
+        <button onclick="showSub('benefits')">Benefits</button>
+    </div>
+
+
+    <!-- JOIN -->
+    <div id="join" class="subsection active membership-card">
+          <div class="membership-info">
+        <h3>Apply for PASER Membership</h3>
+        <p>
+            Become part of a vibrant community of science education researchers,
+            educators, and innovators. PASER membership offers opportunities for
+            collaboration, professional growth, and knowledge exchange.
+        </p>
+        </div>  
+        <form class="membership-form">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Surname" required>
+            <input type="email" placeholder="Cellphone No." required>
+            <input type="text" placeholder="Email Address" required>
+            <input type="text" placeholder="Institution" required>
+
+            <select required>
+                <option value="">Role</option>
+                <option>Postgraduate Student</option>
+                <option>Lecturer / Researcher</option>
+                <option>Teacher Educator</option>
+                <option>Other</option>
+            </select>
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </div>
+
+
+    <!-- WHO -->
+    <div id="who" class="subsection membership-card">
+        <h3>Who Can Join</h3>
+        <ul>
+            <li>Postgraduate students (Honours, Masters, PhD)</li>
+            <li>Science/STEM education researchers</li>
+            <li>Teacher educators and lecturers</li>
+            <li>Curriculum specialists and policymakers</li>
+            <li>Professionals interested in science education innovation</li>
+        </ul>
+    </div>
+
+
+    <!-- BENEFITS -->
+    <div id="benefits" class="subsection membership-card">
+        <h3>Member Benefits</h3>
+        <ul>
+            <li>Access to PASER conferences and seminars</li>
+            <li>Research presentation opportunities</li>
+            <li>Continental collaboration networks</li>
+            <li>Mentorship from leading scholars</li>
+            <li>Calls for papers and research funding opportunities</li>
+            <li>Professional development and partnerships</li>
+        </ul>
+    </div>
+
+</section>
+
+
+<!-- NEWS -->
+<section id="news" class="section">
+    
+    <div class="video-bg">
+    <video autoplay muted loop playsinline>
+        <source src="images/news%20section.mp4" type="video/mp4">
+    </video>
+    </div>
+
+
+    <div class="image-card-layout">
+
+    <div class="card-text">
+        <h2>News & Events</h2>
+
+        <p>
+            Stay informed about the latest PASER activities, announcements, and opportunities.
+            From conferences and workshops to member achievements and research calls,
+            this section keeps our community connected and engaged.
+        </p>
+    </div>
+
+</div>
+
+
+
+    <div class="news-grid">
+
+        <!-- Announcement -->
+        <div class="news-card highlight">
+            <span class="tag">Announcement</span>
+            <h3>Abstract Submission Deadline Extended</h3>
+            <p>
+                The submission deadline for PASER 2026 abstracts has been extended to
+                30 May 2025 to accommodate additional contributors.
+            </p>
+        </div>
+
+
+        <!-- Webinar -->
+        <div class="news-card">
+            <span class="tag">Webinar</span>
+            <h3>Inquiry-Based Science Teaching Workshop</h3>
+            <p>
+                Join our upcoming virtual workshop exploring practical strategies for
+                implementing inquiry-based learning in diverse classrooms.
+            </p>
+        </div>
+
+
+        <!-- Member highlight -->
+        <div class="news-card">
+            <span class="tag">Member Highlight</span>
+            <h3>New Publication in Science Education Journal</h3>
+            <p>
+                Congratulations to PASER members whose collaborative research has been
+                published in the Journal of Research in Science Teaching.
+            </p>
+        </div>
+
+
+        <!-- Event -->
+        <div class="news-card">
+            <span class="tag">Event</span>
+            <h3>Monthly Research Seminar Series</h3>
+            <p>
+                A new online seminar series launches this term, connecting postgraduate
+                researchers across Africa to share emerging work and ideas.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
