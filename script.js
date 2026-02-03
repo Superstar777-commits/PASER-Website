@@ -84,13 +84,21 @@ function showSection(id) {
 }
 
 function showSub(id) {
-    document.querySelectorAll('.subsection').forEach(sub => sub.classList.remove('active'));
-    document.getElementById(id).classList.add('active');
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    const section = target.closest(".section");
+    if (!section) return;
+
+    section.querySelectorAll('.subsection').forEach(sub => sub.classList.remove('active'));
+    target.classList.add('active');
+
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function goToConference2026() {
     showSection('conferences');
-    showSub('2026');
+    showSub('conf2026');
 }
 
 document.addEventListener("click", (e) => {
